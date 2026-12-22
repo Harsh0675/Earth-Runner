@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #1b1a17;
+  color: #f1e9d6;
+  font-family: "Courier New", ui-monospace, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+main { width: min(960px, 100%); padding: 12px; text-align: center; }
+header h1 { letter-spacing: 6px; font-size: clamp(20px, 5vw, 34px); color: #f0b84a; }
+header p { opacity: .7; margin: 4px 0 12px; font-size: 14px; }
+.frame { border: 4px solid #5a3d22; border-radius: 6px; background: #000; line-height: 0; overflow: hidden; }
+canvas { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+.help { margin-top: 12px; font-size: 13px; opacity: .75; }
+.touch { display: none; gap: 12px; margin-top: 12px; }
+.touch button {
+  flex: 1; padding: 18px 0; font: bold 18px "Courier New", monospace;
+  background: #5a3d22; color: #f1e9d6; border: 3px solid #f0b84a; border-radius: 8px;
+}
+.touch button:active { background: #f0b84a; color: #1b1a17; }
+@media (pointer: coarse) { .touch { display: flex; } .help { display: none; } }
+.row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+.mute { margin-top: 0; padding: 8px 16px; font: bold 13px "Courier New", monospace; background: transparent; color: #f1e9d6; border: 2px solid #5a3d22; border-radius: 6px; cursor: pointer; }
+.mute:hover { border-color: #f0b84a; color: #f0b84a; }

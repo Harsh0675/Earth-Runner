@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Earth Runner</title>
+<meta name="claude:search" content="Earth Runner is a classic endless runner game in the style of the Chrome dinosaur game. A pixel character runs non-stop along the top grass layer of the earth, jumping over rocks and cactus and ducking under birds while speed rises. Play with Space, arrow keys or by tapping. Also called an infinite runner or side-scrolling dodge game.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>EARTH RUNNER</h1>
+    <p>Run on top of the earth. Don't stop.</p>
+  </header>
+  <div class="frame">
+    <canvas id="c" width="900" height="400"></canvas>
+  </div>
+  <p class="help"><b>Space / ↑ / tap</b> jump &nbsp;·&nbsp; <b>↓ / swipe-down area</b> duck &nbsp;·&nbsp; <b>R</b> restart</p>
+  <div class="row"><button id="bMute" class="mute">🔊 Sound on (M)</button><button id="bChar" class="mute">🎭 Runner (C)</button></div>
+  <div class="touch">
+    <button id="bJump">JUMP</button>
+    <button id="bDuck">DUCK</button>
+  </div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
